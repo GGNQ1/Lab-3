@@ -1,0 +1,155 @@
+body {
+    background-color: #cfcfcf;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== CAIXA PRINCIPAL ===== */
+.pagina {
+    width: 1000px;
+    margin: 20px auto;
+    background-color: #f4f4f4;
+    border: 1px solid #999;
+}
+
+/* ===== CAIXA BEGE SUPERIOR COM BORDA AZUL ===== */
+header {
+    position: relative;
+    background-color: #efe8d8; /* bege */
+    border: 3px solid #2f5fa7; /* azul */
+    height: 130px;
+    text-align: center;
+}
+
+/* Título */
+header h1 {
+    margin: 0;
+    line-height: 130px;
+    color: green;
+    font-family: "Times New Roman", serif;
+    font-size: 32px;
+}
+
+/* Logos superiores */
+.logo-esq,
+.logo-dir {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 70px;
+    width: auto;
+}
+
+.logo-esq {
+    left: 30px;
+}
+
+.logo-dir {
+    right: 30px;
+}
+
+/* ===== MENU ===== */
+nav {
+    background-color: #7ec0d6;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 12px 0;
+}
+
+nav li {
+    margin: 0 40px;
+    color: darkred;
+    font-weight: bold;
+}
+
+/* ===== SEÇÕES ===== */
+section {
+    padding: 20px 80px;
+    text-align: center;
+}
+
+section h2 {
+    font-family: "Times New Roman", serif;
+}
+
+section p {
+    text-align: justify;
+    font-size: 20px;
+}
+
+/* ===== LIVROS ===== */
+.livros {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 30px;
+}
+
+.livros img {
+    height: 340px;
+}
+
+/* ===== FEI ===== */
+.fei {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 25px;
+}
+
+.fei img {
+    width: 350px;
+}
+
+/* ===== TABELA ===== */
+table {
+    margin: 20px auto;
+    border: 3px dashed red;
+    padding: 10px;
+}
+
+th, td {
+    padding: 8px 20px;
+}
+
+/* ===== CAIXA AMARELA ===== */
+.box-amarela {
+    background-color: yellow;
+    width: 70%;
+    margin: 20px auto;
+    padding: 10px;
+    text-align: left;
+}
+
+/* ===== CAIXA BEGE INFERIOR ===== */
+footer {
+    position: relative;
+    background-color: #efe8d8; /* bege */
+    border-top: 3px solid #2f5fa7; /* azul */
+    text-align: center;
+    padding: 30px;
+    font-family: "Comic Sans MS";
+    font-size: 15pt;
+}
+
+/* Logos rodapé */
+.logo-html,
+.logo-css {
+    position: absolute;
+    bottom: 15px;
+    height: 50px;
+    width: auto;
+}
+
+.logo-html {
+    left: 30px;
+}
+
+.logo-css {
+    right: 30px;
+}
